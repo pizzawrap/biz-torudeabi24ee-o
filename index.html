@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TorudeAbi24.ee | Your Electrician & Home Goods Experts</title>
+    <style>
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #ecf0f1;
+            --accent-color: #2980b9;
+            --background-color: #161e2c;
+            --text-color: #ffffff;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--accent-color);
+        }
+
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            background-color: var(--background-color);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .hero-section {
+            background-image: url('path-to-hero-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--text-color);
+            text-align: center;
+        }
+
+        .hero-section h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-section p {
+            font-size: 1.5rem;
+            opacity: 0.8;
+        }
+
+        .about-section {
+            background-color: var(--secondary-color);
+            padding: 4rem 2rem;
+            color: var(--text-color);
+        }
+
+        .services-section {
+            padding: 4rem 2rem;
+            display: grid;
+            gap: 2rem;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        }
+
+        .service-item {
+            background-color: var(--background-color);
+            padding: 2rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .testimonials-section {
+            background-image: url('path-to-bg.jpg');
+            background-size: cover;
+            color: var(--text-color);
+            padding: 4rem 2rem;
+            position: relative;
+        }
+
+        .testimonial-card {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 2rem;
+            border-radius: 8px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-section {
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+
+        .footer {
+            background-color: var(--background-color);
+            padding: 1rem 2rem;
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--text-color);
+        }
+    </style>
+</head>
+<body>
+    <div class="sticky-nav">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <section id="hero" class="hero-section" data-animated="fade-in">
+        <h1>Welcome to TorudeAbi24.ee</h1>
+        <p>Expert Electrician & Home Goods Store in Tallinn</p>
+    </section>
+
+    <section id="about" class="about-section" data-animated="smooth-scroll">
+        <h2>About Us</h2>
+        <p>TorudeAbi24.ee is a leading electrician and home goods store, serving Tallinn since 2015.</p>
+    </section>
+
+    <section id="services" class="services-section" data-animated="smooth-scroll">
+        <div class="service-item">
+            <h3>Electrician Services</h3>
+            <p>Quick and reliable electrician services for all your needs.</p>
+        </div>
+        <div class="service-item">
+            <h3>Home Goods Store</h3>
+            <p>Browse and purchase a wide range of home essentials online or in-store.</p>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials-section" data-animated="smooth-scroll">
+        <h2>Testimonials</h2>
+        <div class="testimonial-card">
+            <p><strong>Musavər Əhmədov:</strong> They were quick and helpful.</p>
+        </div>
+        <div class="testimonial-card">
+            <p><strong>Liisbet Linntamm:</strong> No waiting time! They were quick to arrive and fix an electrical problem in a boiler. Excellent work!</p>
+        </div>
+        <div class="testimonial-card">
+            <p><strong>K F:</strong> Do not contact them, just horrible......</p>
+        </div>
+        <div class="testimonial-card">
+            <p><strong>Arita Bluka:</strong> Ordered big car for 150Eur. Small car arrived with 4hourse delay. Received bill for 5 hours work that never was done. Office ignored on any enquiries. Do not use this company. FRAUD</p>
+        </div>
+        <div class="testimonial-card">
+            <p><strong>Heike Viitkin:</strong> I recommend. Technician Sajjad arrived quickly and resolved the issue professionally. Would call them again if any issues with plumbing.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section" data-animated="smooth-scroll">
+        <h2>Contact Us</h2>
+        <address>Uus tn 19, 10111 Tallinn, Estonia</address>
+        <p><strong>Phone:</strong> 633 2211</p>
+    </section>
+
+    <div class="footer" data-animated="fade-in">
+        &copy; 2023 TorudeAbi24.ee. All rights reserved.
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const elements = document.querySelectorAll('[data-animated]');
+            elements.forEach(el => {
+                el.classList.remove('opacity-0');
+                el.classList.add('transition-opacity duration-1000');
+            });
+        });
+    </script>
+</body>
+</html>
